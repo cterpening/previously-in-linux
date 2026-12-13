@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Previously in Linux</title>
+    <link>https://previously-in-linux.mythicpenny7.chatgpt.site/</link>
+    <atom:link href="https://previously-in-linux.mythicpenny7.chatgpt.site/feed.xml" rel="self" type="application/rss+xml" />
+    <description>A short, independent briefing for people who run Linux. Hear what changed in distributions and kernels, what needs a reboot, and whether to upgrade, patch, or wait. Narration is AI-generated.</description>
+    <language>en-us</language>
+    <image>
+      <url>https://previously-in-linux.mythicpenny7.chatgpt.site/artwork/show-cover.jpg</url>
+      <title>Previously in Linux</title>
+      <link>https://previously-in-linux.mythicpenny7.chatgpt.site/</link>
+    </image>
+    <itunes:author>Previously in Linux</itunes:author>
+    <itunes:owner>
+      <itunes:name>Previously in Linux</itunes:name>
+      <itunes:email>PreviouslyInPodcasts@hotmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://previously-in-linux.mythicpenny7.chatgpt.site/artwork/show-cover.jpg" />
+    <itunes:category text="Technology" />
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>NixOS upgrade watch and Ubuntu’s kernel update</title>
+      <link>https://previously-in-linux.mythicpenny7.chatgpt.site/episodes/2026-12-12/</link>
+      <description>NixOS release and support dates, an Ubuntu kernel update, and why upstream stable and release candidates are different from your distro’s update. December 1–12, 2026 coverage. AI-generated narration. Transcript and sources: https://previously-in-linux.mythicpenny7.chatgpt.site/episodes/2026-12-12/</description>
+      <guid isPermaLink="true">https://previously-in-linux.mythicpenny7.chatgpt.site/episodes/2026-12-12/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:31:39 +0000</pubDate>
+      <itunes:duration>00:01:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://previously-in-linux.mythicpenny7.chatgpt.site/audio/2026-12-12.mp3" length="1246512" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>systemd 263 RC3: test isolation in a lab</title>
+      <link>https://previously-in-linux.mythicpenny7.chatgpt.site/episodes/2026-12-11/</link>
+      <description>December 11, 2026 coverage: Use a lab to check runtime writes and expected host connections before relying on these systemd changes. Backfill published December 12, 2026 Eastern. AI-generated narration. Transcript and sources: https://previously-in-linux.mythicpenny7.chatgpt.site/episodes/2026-12-11/</description>
+      <guid isPermaLink="true">https://previously-in-linux.mythicpenny7.chatgpt.site/episodes/2026-12-11/</guid>
+      <pubDate>Sun, 13 Dec 2026 01:10:20 +0000</pubDate>
+      <itunes:duration>00:00:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://previously-in-linux.mythicpenny7.chatgpt.site/audio/2026-12-11.mp3" length="346576" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Mesa 26.3.2: test the GPU path that matters</title>
+      <link>https://previously-in-linux.mythicpenny7.chatgpt.site/episodes/2026-12-09/</link>
+      <description>December 9, 2026 coverage: Mesa’s bug-fix release addresses specific GPU issues. Test the workload that matches your hardware. Backfill published December 12, 2026 Eastern. AI-generated narration. Transcript and sources: https://previously-in-linux.mythicpenny7.chatgpt.site/episodes/2026-12-09/</description>
+      <guid isPermaLink="true">https://previously-in-linux.mythicpenny7.chatgpt.site/episodes/2026-12-09/</guid>
+      <pubDate>Sun, 13 Dec 2026 01:10:20 +0000</pubDate>
+      <itunes:duration>00:00:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://previously-in-linux.mythicpenny7.chatgpt.site/audio/2026-12-09.mp3" length="260848" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Debian 13: patch the kernel, then verify it is running</title>
+      <link>https://previously-in-linux.mythicpenny7.chatgpt.site/episodes/2026-12-07/</link>
+      <description>December 7, 2026 coverage: Patch the Debian Trixie kernel through the distribution and confirm the updated kernel boots. Backfill published December 12, 2026 Eastern. AI-generated narration. Transcript and sources: https://previously-in-linux.mythicpenny7.chatgpt.site/episodes/2026-12-07/</description>
+      <guid isPermaLink="true">https://previously-in-linux.mythicpenny7.chatgpt.site/episodes/2026-12-07/</guid>
+      <pubDate>Sun, 13 Dec 2026 01:10:20 +0000</pubDate>
+      <itunes:duration>00:00:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://previously-in-linux.mythicpenny7.chatgpt.site/audio/2026-12-07.mp3" length="293628" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>OpenZFS 2.4.5 adds Linux 7.3 support</title>
+      <link>https://previously-in-linux.mythicpenny7.chatgpt.site/episodes/2026-12-03/</link>
+      <description>December 3, 2026 coverage: Pair the new kernel with a compatible storage module, and keep a known-good boot option. Backfill published December 12, 2026 Eastern. AI-generated narration. Transcript and sources: https://previously-in-linux.mythicpenny7.chatgpt.site/episodes/2026-12-03/</description>
+      <guid isPermaLink="true">https://previously-in-linux.mythicpenny7.chatgpt.site/episodes/2026-12-03/</guid>
+      <pubDate>Sun, 13 Dec 2026 01:10:20 +0000</pubDate>
+      <itunes:duration>00:00:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://previously-in-linux.mythicpenny7.chatgpt.site/audio/2026-12-03.mp3" length="290300" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>
